@@ -1,0 +1,7 @@
+Student Grades:
+Dennis:85.5
+Alex:92.0
+Charlie:78.5
+Emma:78.5 
+Jose:90.75
+Mercy:78.9 
